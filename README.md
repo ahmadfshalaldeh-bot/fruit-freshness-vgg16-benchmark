@@ -1,11 +1,11 @@
 # One Capture, Nine Files
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24242046.svg)](https://doi.org/10.5281/zenodo.24242046)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25125422.svg)](https://doi.org/10.5281/zenodo.25125422)
 
 Code, provenance records, split files and results for the article in revision at *Applied Sciences* (MDPI):
 **Shalaldeh, A. "One Capture, Nine Files: Provenance Audit and Sibling-Controlled Evaluation of Deep Learning Classifiers on a Public Fresh and Rotten Fruit Image Dataset."**
 
-Version 3.0 is the version used in the revised article (round 1). It adds the folder `v3/` and leaves `v2/` unchanged. The concept DOI [10.5281/zenodo.24242046](https://doi.org/10.5281/zenodo.24242046) always resolves to the latest version. Version 2.0 ([10.5281/zenodo.24273731](https://doi.org/10.5281/zenodo.24273731)) holds the records of the first submission, and version 1.0 ([10.5281/zenodo.24242047](https://doi.org/10.5281/zenodo.24242047)) the earlier single-split configuration.
+Version 3.0 ([10.5281/zenodo.25125422](https://doi.org/10.5281/zenodo.25125422)) is the version used in the revised article (round 1). It adds the folder `v3/` and leaves `v2/` unchanged. The concept DOI [10.5281/zenodo.24242046](https://doi.org/10.5281/zenodo.24242046) always resolves to the latest version. Version 2.0 ([10.5281/zenodo.24273731](https://doi.org/10.5281/zenodo.24273731)) holds the records of the first submission, and version 1.0 ([10.5281/zenodo.24242047](https://doi.org/10.5281/zenodo.24242047)) the earlier single-split configuration.
 
 ## What changed in version 3.0
 
