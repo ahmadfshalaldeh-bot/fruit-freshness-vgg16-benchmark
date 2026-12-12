@@ -1,0 +1,28 @@
+{
+  "run_id": "E4Xvgg16_image_r2",
+  "fine_tune": false,
+  "seed": 502,
+  "epochs_run": 64,
+  "updates": 19072,
+  "n_train": 9519,
+  "n_val": 2040,
+  "minutes": 10.69,
+  "preprocess": "vgg_caffe",
+  "finished_utc": "2026-12-10T19:04:51+00:00",
+  "start_weights_sha256": "84ebf5f6c8d12a97197ffca58308e7fbbb7aee609d8868a1e772b860319ded71",
+  "optimizer_iterations": 19072,
+  "backbone": "vgg16",
+  "init_from": null,
+  "split_integrity": null,
+  "eval": {
+    "test": {
+      "n": 2040,
+      "correct": 2036
+    },
+    "ext": {
+      "n": 1193,
+      "correct": 894
+    }
+  },
+  "best_epoch": 54
+}

@@ -1,0 +1,69 @@
+{
+  "pHash (D4)": {
+    "average_precision": 0.09276286227044703,
+    "roc_auc": 0.6170328670508471,
+    "recall_at_1": 0.3727479961761894,
+    "recall_at_8": 0.10832597985145967,
+    "positives": 54396,
+    "pairs": 15935337
+  },
+  "VGG16 (ImageNet)": {
+    "average_precision": 0.18670776764989372,
+    "roc_auc": 0.8922076772369599,
+    "recall_at_1": 0.7150525773953967,
+    "recall_at_8": 0.3989171997941025,
+    "positives": 54396,
+    "pairs": 15935337
+  },
+  "CLIP ViT-B/32": {
+    "average_precision": 0.10542847140943523,
+    "roc_auc": 0.8541561279338128,
+    "recall_at_1": 0.7290241929553644,
+    "recall_at_8": 0.3831899404367968,
+    "positives": 54396,
+    "pairs": 15935337
+  },
+  "DINOv2 ViT-S/14": {
+    "average_precision": 0.40290520384852463,
+    "roc_auc": 0.975307301081591,
+    "recall_at_1": 0.8461651592028826,
+    "recall_at_8": 0.6783954702551658,
+    "positives": 54396,
+    "pairs": 15935337
+  },
+  "DINOv2 rotation-pooled": {
+    "average_precision": 0.5375251395668809,
+    "roc_auc": 0.9882960889586709,
+    "recall_at_1": 0.8510919920582396,
+    "recall_at_8": 0.795867343186999,
+    "positives": 54396,
+    "pairs": 15935337
+  },
+  "balanced_sample": {
+    "pHash (D4)": {
+      "roc_auc": 0.622138,
+      "average_precision": 0.6478436426018354
+    },
+    "VGG16 (ImageNet)": {
+      "roc_auc": 0.8869650000000001,
+      "average_precision": 0.8979765660164492
+    },
+    "CLIP ViT-B/32": {
+      "roc_auc": 0.8357797222222222,
+      "average_precision": 0.8529256232277118
+    },
+    "DINOv2 ViT-S/14": {
+      "roc_auc": 0.9715016666666667,
+      "average_precision": 0.9729755354979679
+    },
+    "DINOv2 rotation-pooled": {
+      "roc_auc": 0.985979,
+      "average_precision": 0.9871078690188931
+    },
+    "ORB+RANSAC inliers": {
+      "roc_auc": 0.8467548333333332,
+      "average_precision": 0.8765882145352879
+    },
+    "n_pairs": 6000
+  }
+}

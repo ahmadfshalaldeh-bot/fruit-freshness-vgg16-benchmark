@@ -1,0 +1,55 @@
+{
+  "run_id": "E6ft_k1_s1_f1",
+  "fine_tune": true,
+  "seed": 101,
+  "epochs_run": 12,
+  "updates": 3372,
+  "n_train": 8976,
+  "n_val": 1323,
+  "minutes": 3.78,
+  "preprocess": "vgg_caffe",
+  "finished_utc": "2026-12-10T07:58:02+00:00",
+  "start_weights_sha256": "374890ae9b383d2d01cbc171761e764144b39848c16a0ad68babd973a5d6fbfb",
+  "optimizer_iterations": 3372,
+  "backbone": "vgg16",
+  "init_from": "E3ft_s1_f1",
+  "split_integrity": {
+    "files_train_val": 0,
+    "files_train_test": 0,
+    "files_val_test": 0,
+    "groups_train_val": 0,
+    "groups_val_test": 0,
+    "groups_train_test": 299,
+    "sha_train_test": 0
+  },
+  "eval": {
+    "orig": {
+      "n": 300,
+      "correct": 299
+    },
+    "held": {
+      "n": 300,
+      "correct": 299
+    },
+    "val": {
+      "n": 1323,
+      "correct": 1308
+    },
+    "orig_corner": {
+      "n": 300,
+      "correct": 299
+    },
+    "held_filled": {
+      "n": 186,
+      "correct": 185
+    },
+    "held_rot": {
+      "n": 186,
+      "correct": 185
+    },
+    "ext": {
+      "n": 1193,
+      "correct": 717
+    }
+  }
+}

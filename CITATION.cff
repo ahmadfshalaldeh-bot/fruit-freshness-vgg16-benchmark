@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, the capture-group identifiers or the split files, please cite it as below."
-title: "One Photograph, Nine Files: Provenance Audit and Sibling-Controlled Evaluation of a Public Fresh and Rotten Fruit Image Dataset (code, splits and results)"
+title: "One Capture, Nine Files: Provenance Audit and Sibling-Controlled Evaluation of Deep Learning Classifiers on a Public Fresh and Rotten Fruit Image Dataset (code, splits and results)"
 authors:
   - family-names: Shalaldeh
     given-names: Ahmad
     affiliation: "Al-Ahliyya Amman University"
 repository-code: "https://github.com/ahmadfshalaldeh-bot/fruit-freshness-vgg16-benchmark"
 license: MIT
-version: "2.0"
-doi: 10.5281/zenodo.24273731
-date-released: 2026-11-16
+version: "3.0"
+doi: 10.5281/zenodo.24242046
+date-released: 2026-12-12

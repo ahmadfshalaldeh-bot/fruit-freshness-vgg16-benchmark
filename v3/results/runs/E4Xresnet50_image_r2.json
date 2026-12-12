@@ -1,0 +1,28 @@
+{
+  "run_id": "E4Xresnet50_image_r2",
+  "fine_tune": false,
+  "seed": 502,
+  "epochs_run": 58,
+  "updates": 17284,
+  "n_train": 9519,
+  "n_val": 2040,
+  "minutes": 9.62,
+  "preprocess": "vgg_caffe",
+  "finished_utc": "2026-12-10T19:55:32+00:00",
+  "start_weights_sha256": "c50cca7b56b7c221ae91e868b4b7a3abf7db09611fc077e0864449ca2e63b442",
+  "optimizer_iterations": 17284,
+  "backbone": "resnet50",
+  "init_from": null,
+  "split_integrity": null,
+  "eval": {
+    "test": {
+      "n": 2040,
+      "correct": 2034
+    },
+    "ext": {
+      "n": 1193,
+      "correct": 860
+    }
+  },
+  "best_epoch": 48
+}

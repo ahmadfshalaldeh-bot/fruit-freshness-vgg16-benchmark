@@ -1,0 +1,31 @@
+sheet_id,family,all_nine_same_capture (y/n),notes,author_check (agree / change)
+F01,freshbanana|Screen Shot 2018-06-12 at 9.55.53 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F02,freshbanana|Screen Shot 2018-06-12 at 9.56.39 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F03,freshoranges|Screen Shot 2018-06-12 at 11.59.23 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F04,rottenbanana|Screen Shot 2018-06-12 at 9.20.31 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F05,rottenoranges|Screen Shot 2018-06-12 at 11.20.30 PM.png,y,"Draft (Claude): all nine the same picture; the original already has a black background, so its corners are black before any rotation. 'vertical_flip' is a left-right mirror.",agree
+F06,freshapples|Screen Shot 2018-06-08 at 5.11.08 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F07,rottenoranges|Screen Shot 2018-06-12 at 11.23.40 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F08,freshoranges|Screen Shot 2018-06-12 at 11.50.47 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F09,freshapples|Screen Shot 2018-06-08 at 5.25.02 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F10,rottenapples|Screen Shot 2018-06-07 at 2.51.01 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F11,rottenoranges|Screen Shot 2018-06-12 at 11.27.12 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F12,rottenbanana|Screen Shot 2018-06-12 at 9.08.54 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F13,rottenoranges|Screen Shot 2018-06-12 at 11.31.39 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F14,rottenapples|Screen Shot 2018-06-08 at 2.40.38 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F15,rottenbanana|Screen Shot 2018-06-12 at 9.00.17 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F16,freshapples|Screen Shot 2018-06-08 at 5.00.26 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F17,rottenbanana|Screen Shot 2018-06-12 at 8.52.01 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F18,rottenbanana|Screen Shot 2018-06-12 at 9.19.08 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F19,rottenapples|Screen Shot 2018-06-08 at 2.25.43 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F20,freshbanana|Screen Shot 2018-06-12 at 9.59.35 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F21,freshbanana|Screen Shot 2018-06-12 at 9.51.36 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F22,freshbanana|Screen Shot 2018-06-12 at 9.45.28 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F23,rottenapples|Screen Shot 2018-06-07 at 2.20.29 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F24,rottenapples|Screen Shot 2018-06-07 at 2.41.07 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F25,rottenapples|Screen Shot 2018-06-07 at 2.37.20 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F26,rottenbanana|Screen Shot 2018-06-12 at 9.18.50 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F27,rottenoranges|Screen Shot 2018-06-12 at 11.44.34 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F28,rottenapples|Screen Shot 2018-06-07 at 2.46.12 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F29,freshapples|Screen Shot 2018-06-08 at 5.27.06 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
+F30,rottenbanana|Screen Shot 2018-06-12 at 9.13.16 PM.png,y,Draft (Claude): all nine files show the same picture; the 'vertical_flip' file is a left-right mirror image.,agree
